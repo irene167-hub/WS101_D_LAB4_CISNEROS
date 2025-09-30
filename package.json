@@ -1,0 +1,11 @@
+{
+  "name": "ws101_d_lab4_cisneros",
+  "version": "1.0.0",
+  "description": "Lab 4 - Student Grade Analyzer by Cisneros",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Irene G. Cisneros",
+  "license": "ISC"
+}
